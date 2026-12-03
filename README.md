@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🎓 CS Student<br>- 💻 C++ | C | Data Structures & Algorithms<br>- 🔐 Exploring Cybersecurity<br>- 🧠 Currently improving my problem-solving skills<br>- 🚀 Building projects and learning through practice<br>- 📚 Always curious about new technologies<br><br>> Learn. Build. Break. Fix. Repeat. 
+- 🎓 CS Student<br>- 💻 C++ | C | Data Structures & Algorithms| JAVA | ASSEMBLY LANGUAGE <br>- 🔐 Exploring Cybersecurity<br>- 🧠 Currently improving my problem-solving skills<br>- 🚀 Building projects and learning through practice<br>- 📚 Always curious about new technologies<br><br>> Learn. Build. Break. Fix. Repeat. 
 
 
 ## 🌐 Socials:
